@@ -46,7 +46,7 @@ class ElementButtonGroup extends BaseElement
     {
         $fields = parent::getCMSFields();
 
-        $fields->removeByName(['Alignment','Size']);
+        $fields->removeByName(['Alignment','Size','Links']);
 
         $fields->addFieldToTab(
             'Root.Main',
