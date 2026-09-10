@@ -19,7 +19,7 @@ class ElementButtonGroup extends BaseElement
     private static string $singular_name = 'Button Group';
     private static string $plural_name = 'Button Groups';
     private static string $description = 'A group of buttons';
-    private static string $icon = 'font-icon-button';
+    private static $icon = 'font-icon-block-link';
 
     private static array $db = [
         'Alignment'   => "Enum('align-left,align-center,align-right,align-spaced','align-left')",
