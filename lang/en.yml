@@ -1,0 +1,10 @@
+en:
+  Antlion\ElementButtonGroup\Elements\ElementButtonGroup:
+    PLURALNAME: 'Button Groups'
+    PLURALS:
+      one: 'A Button Group'
+      other: '{count} Button Groups'
+    SINGULARNAME: 'Button Group'
+    db_Alignment: Alignment
+    db_Size: Size
+    has_many_Links: Links
